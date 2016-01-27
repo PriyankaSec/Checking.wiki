@@ -1,0 +1,1 @@
+Spread.Views is a pure javascript based control which provides a customizable grid and other powerful features for creating flexible data presentation widgets. The following section explains some of the underlying concepts for this unique and powerful product.
