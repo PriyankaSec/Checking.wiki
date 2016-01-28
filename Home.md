@@ -68,3 +68,5 @@ below:</p>
 
     <li><a href="WorkingwithColumns.html" data-auto-update-caption="true">Working with Columns</a></li>
 </ul>
+
+![Chair](https://github.com/PriyankaSec/Checking/blob/master/Images/Chair1.jpg)
